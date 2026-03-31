@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include './shared_parts/for_head/forum_style.html' %}
+    <link rel="stylesheet" href="../static/new.css">
+</head>
+<body>
+
+    <div class="w-options">
+        <a class="option" href="{{ url_for('welcome') }}">Главная</a>
+        <a class="option" href="{{ url_for('login') }}">Вход</a>
+        <a class="option" href="{{ url_for('registrate') }}">Регистрация</a>
+    </div>
+    <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+    <a href="{{ url_for('main') }}"><h1>Войти в качестве гостя!!!</h1></a>
+
+</body>
+</html>

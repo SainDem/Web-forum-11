@@ -1,0 +1,12 @@
+<div>
+        <form action="/forum/{{ theme | urlencode | replace('/', '%2F') }}/{{ theme_id }}/add_post" method="post" id="form">
+
+            <label for="comment-entry" id="comment-text">Комментарий: </label>
+            <textarea id="comment-entry" name="comment" minlength="3" required></textarea>
+
+            <input id="reply-entry" name="reply_to" type="hidden">
+
+            <button id="send-btn" type="submit">Отправить!</button>
+
+        </form>
+</div>

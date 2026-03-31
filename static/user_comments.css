@@ -1,0 +1,141 @@
+/* Общие стили */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Темно-серый фон */
+    color: #eee; /* Светло-серый текст */
+    position: relative; /* Добавлено для корректного позиционирования абсолютных элементов (ссылок h2/h3) */
+}
+
+a {
+    color: #f44336; /* Красный цвет */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d32f2f; /* Более темный красный при наведении */
+}
+
+
+/* Стили для контейнера форума (списка сообщений) */
+#forum {
+    max-width: 800px; /* Ограничение ширины */
+    margin: 20px auto; /* Центрирование */
+    background-color: #333; /* Темно-серый фон */
+    border-radius: 5px;
+    padding: 20px;
+    padding-top: 1px;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Тень */
+    height: 650px; /* Увеличенная высота */
+}
+
+
+/* Заголовок темы */
+#title {
+    text-align: center;
+    height: fit-content;
+    max-height: 100px;
+    margin-bottom: 5px;
+}
+
+#title h1 {
+    color: #f44336;
+}
+
+
+/* Контейнер для сообщений */
+#comments {
+    margin-bottom: 20px;
+    margin-right: 5px;
+    height: 530px; /* Фиксированная высота для списка сообщений */
+    overflow-y: auto; /* Вертикальный скроллбар */
+}
+
+
+/* Стилизация скроллбара */
+#comments::-webkit-scrollbar {
+    width: 8px; /* Ширина скроллбара */
+}
+
+#comments::-webkit-scrollbar-track {
+    background-color: #212121; /* Цвет фона трека */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb {
+    background-color: #f44336; /* Цвет ползунка */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb:hover {
+    background-color: #d32f2f; /* Цвет ползунка при наведении */
+}
+
+
+/* Отдельное сообщение */
+.comment {
+    padding: 8px;
+    border-bottom: 1px solid #555; /* Разделитель между сообщениями */
+    display: flex;
+    flex-direction: column;
+}
+
+.comment:last-child {
+    border-bottom: none;
+}
+
+.comment a.username {
+    color: #eee;
+    display: block;
+    padding: 6px 10px;
+    background-color: #424242;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 5px;
+}
+
+
+/* Текст сообщения (без свечения при наведении) */
+.comment-text {
+    color: #ccc;
+    display: block;
+    padding: 0 10px 5px;
+    line-height: 1.4;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.comment-text:hover {
+    color: inherit;
+}
+
+
+/* Ссылка "Выйти из системы!" (h2, в правом верхнем углу) */
+body > a[href="/logout"] h1 {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    margin: 0;
+    color: #9c27b0;
+    transition: color 0.3s ease;
+    font-size: 1.6em;
+    white-space: nowrap;
+}
+
+body > a[href="/logout"] h1:hover {
+    color: #ba68c8;
+}
+
+.back {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    margin: 0;
+    color: #9c27b0;
+    transition: color 0.3s ease;
+    font-size: 1.3em;
+    white-space: nowrap;
+}

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include './shared_parts/for_head/forum_style.html' %}
+    {% include './coments/parts/for_head/coms_of_user_css.html' %}
+</head>
+<body>
+    {% include './coments/parts/for_body/coms_of_user.html' %}
+    <a href="{{ url_for('ver_a', theme=theme, theme_id=theme_id) }}"><h3 class="back">Назад к обсуждению!</h3></a>
+
+    <a href="/logout"><h1>Выйти из системы!</h1></a>
+
+</body>
+</html>

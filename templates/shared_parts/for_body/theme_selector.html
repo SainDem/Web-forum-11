@@ -1,0 +1,24 @@
+<div class="theme-selector">
+        <h1 class="selector-title">Цветовая тема:</h1>
+
+        <label class="color-style" for="lite-theme-inp">
+            <input type="radio" value="1" id="lite-theme-inp" name="color-theme" checked>
+
+            <div class="color-cube" id="lite-color-back"></div>
+            <div class="color-cube" id="lite-color-border"></div>
+            <div class="color-cube" id="lite-color-coms"></div>
+            <div class="color-cube" id="lite-color-btns"></div>
+        </label>
+
+        <label class="color-style" for="dark-theme-inp">
+            <input type="radio" value="2" id="dark-theme-inp" name="color-theme" {% if theme_number == 2 %} checked {% endif %}>
+
+            <div class="color-cube" id="dark-color-back"></div>
+            <div class="color-cube" id="dark-color-border"></div>
+            <div class="color-cube" id="dark-color-coms"></div>
+            <div class="color-cube" id="dark-color-btns"></div>
+        </label>
+
+        <button id="sender">Применить</button>
+
+</div>

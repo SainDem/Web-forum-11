@@ -1,0 +1,19 @@
+<div id="forum">
+
+        <div id="title">
+            <h2>{{ theme }}</h2>
+        </div>
+
+        <div id="comments">
+            {% for message in messages %}
+                <div class="comment">
+                    <a class="username" href="/{{ theme | urlencode | replace('/', '%2F') }}/coms_of_user/{{ message.author_id }}">{{ message.author.username }}{{ message.created_at.strftime('[%d-%m-%y | %H:%M]') }}{% if message.reply_to != '' %}--->{{ message.reply_to }}{% endif %}:</a>
+                    <a class="comment-text">{{ message.message_text }}</a>
+
+                    <button class="reply-btn" id="{{ message.author.username }}">Ответить</button>
+
+                </div>
+            {% endfor %}
+        </div>
+
+</div>

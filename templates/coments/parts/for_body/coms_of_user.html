@@ -1,0 +1,14 @@
+<div id="forum">
+        <div id="title">
+            <h1>Все комментарии пользователя под темой:</h1>
+        </div>
+
+        <div id="comments">
+            {% for message in messages_of_user %}
+                <div class="comment">
+                    <a class="username">{{ message.author.username }}{{ message.created_at.strftime('[%d-%m-%y | %H:%M]') }}:</a>
+                    <a class="comment-text">{{ message.message_text }}</a>
+                </div>
+            {% endfor %}
+        </div>
+</div>

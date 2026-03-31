@@ -1,0 +1,94 @@
+/* Общие стили */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Очень темно-серый фон */
+    color: #eee; /* Светло-серый текст */
+    display: flex; /* Используем Flexbox для центрирования всего содержимого по вертикали */
+    flex-direction: column; /* Элементы будут располагаться друг под другом */
+    justify-content: center; /* Центрирование по вертикали */
+    align-items: center; /* Центрирование по горизонтали */
+    min-height: 100vh; /* Минимальная высота вьюпорта для центрирования */
+}
+
+a {
+    color: #f44336; /* Красный цвет для обычных ссылок */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d32f2f; /* Более темный красный при наведении */
+}
+
+
+/* Стили для плашки с поясняющим текстом */
+.welcome-message {
+    max-width: 680px; /* Ограничение ширины для */
+    margin: 40px auto 20px auto; /* Центрирование по горизонтали, отступы сверху/снизу */
+    background-color: #333; /* Темно-серый фон, как у основного контейнера форума */
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); /* Выраженная тень */
+    text-align: center; /* Центрирование текста внутри плашки */
+}
+
+.welcome-message h1 {
+    color: #f44336; /* Красный цвет для заголовка */
+    margin-bottom: 20px;
+    font-size: 2.2em; /* Чуть крупнее заголовок */
+}
+
+.welcome-message p {
+    color: #ccc; /* Чуть светлее основной текст */
+    margin-bottom: 15px; /* Отступы между параграфами */
+    line-height: 1.6; /* Увеличенный межстрочный интервал для лучшей читаемости */
+    font-size: 1.1em; /* Чуть крупнее шрифт для параграфов */
+}
+
+
+/* Стили для контейнера с кнопками-ссылками */
+.options {
+    max-width: 650px;
+    margin: 20px auto 40px auto; /* Центрирование, отступы */
+    display: flex; /* Используем Flexbox для расположения кнопок в ряд */
+    justify-content: center; /* Центрирование кнопок по горизонтали */
+    gap: 30px;
+    padding: 20px;
+    background-color: #424242; /* Фон, как у формы комментариев */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Стили для кнопок-ссылок (на основе кнопок "Отправить" и "Ответить") */
+.options a {
+    background-color: #f44336; /* Красный цвет */
+    color: #fff; /* Белый текст */
+    padding: 12px 25px; /* Больше отступов для более выраженной кнопки */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Добавляем transform для анимации */
+    display: inline-flex; /* Используем inline-flex для центрирования содержимого (h2) */
+    align-items: center; /* Выравнивание по вертикали */
+    justify-content: center; /* Выравнивание по горизонтали */
+    min-width: 180px;
+    text-align: center; /* Центрирование текста */
+    text-decoration: none; /* Убираем подчеркивание */
+}
+
+.options a:hover {
+    background-color: #d32f2f; /* Темнее красный при наведении */
+    transform: translateY(-2px); /* Легкий подъем кнопки */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Тень при наведении */
+}
+
+
+/* Стили для h2 внутри кнопок-ссылок */
+.options a h2 {
+    margin: 0; /* Убираем стандартные отступы у h2 */
+    color: inherit; /* h2 унаследует цвет от родительского <a> (белый) */
+    font-size: 1.1em; /* Чуть крупнее текст внутри кнопки */
+}

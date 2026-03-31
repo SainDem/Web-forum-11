@@ -1,0 +1,293 @@
+/* Общие стили */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Очень темно-серый фон */
+    color: #eee; /* Светло-серый текст */
+    position: relative; /* Добавлено для корректного позиционирования абсолютных элементов (ссылок h2/h3) */
+}
+
+a {
+    color: #f44336; /* Красный цвет */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d32f2f; /* Более темный красный при наведении */
+}
+
+
+/* Стили для контейнера форума (списка сообщений) */
+#forum {
+    max-width: 800px; /* Ограничение ширины */
+    margin: 20px auto; /* Центрирование */
+    background-color: #333; /* Темно-серый фон */
+    border-radius: 5px;
+    padding: 20px;
+    padding-top: 1px;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Тень */
+    height: 535px; /* Увеличенная высота */
+}
+
+
+/* Заголовок темы */
+#title {
+    text-align: center;
+    height: fit-content;
+    max-height: 100px;
+    overflow-y: auto;
+    margin-bottom: 5px;
+}
+
+#title::-webkit-scrollbar {
+    width: 0px; /* Сделано невидимым: ширина 0 */
+}
+
+#title::-webkit-scrollbar-track {
+    background-color: transparent;
+
+}
+
+#title::-webkit-scrollbar-thumb {
+    background-color: transparent;
+}
+
+#title h2 {
+    color: #f44336;
+}
+
+
+/* Контейнер для сообщений */
+#comments {
+    margin-bottom: 20px;
+    height: 415px; /* Фиксированная высота для списка сообщений */
+    overflow-y: auto; /* Добавляем вертикальный скроллбар */
+}
+
+/* Стилизация скроллбара */
+#comments::-webkit-scrollbar {
+    width: 8px; /* Ширина скроллбара */
+}
+
+#comments::-webkit-scrollbar-track {
+    background-color: #212121; /* Цвет фона трека */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb {
+    background-color: #f44336; /* Цвет ползунка */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb:hover {
+    background-color: #d32f2f; /* Цвет ползунка при наведении */
+}
+
+
+/* Отдельное сообщение */
+.comment {
+    padding: 8px;
+    border-bottom: 1px solid #555; /* Разделитель между сообщениями */
+    display: flex;
+    flex-direction: column;
+}
+
+.comment:last-child {
+    border-bottom: none;
+}
+
+.comment a.username {
+    color: #eee;
+    display: block;
+    padding: 6px 10px;
+    background-color: #424242;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 5px;
+}
+
+.comment a.username:hover {
+    background-color: #616161; /* Свечение при наведении */
+    color: #f44336;
+}
+
+
+/* Текст сообщения */
+.comment-text {
+    color: #ccc;
+    display: block;
+    padding: 0 10px 5px;
+    line-height: 1.4;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.comment-text:hover {
+    color: inherit; /* Убрано свечение при наведении */
+}
+
+
+/* Кнопка "Ответить" */
+.reply-btn {
+    background-color: #f44336;
+    color: #fff;
+    padding: 6px 12px;
+    font-size: 0.85em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-end;
+    margin-top: 5px;
+}
+
+.reply-btn:hover {
+    background-color: #d32f2f;
+}
+
+
+/* Форма добавления сообщения */
+#form {
+    max-width: 800px;
+    margin: 20px auto 0;
+    padding: 20px;
+    padding-top:12px;
+    background-color: #424242;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-wrap: wrap; /* Разрешаем элементам переноситься на новую строку */
+    align-items: center; /* Центрируем элементы по вертикали */
+    column-gap: 10px; /* Промежуток между элементами */
+    height: 105px; /* Убираем фиксированную высоту, чтобы форма могла адаптироваться */
+}
+
+
+/* Лейбл "Комментарий: " */
+#form #comment-text {
+    display: block; /* Лейбл занимает свою собственную строку */
+    width: 100%; /* Занимает всю ширину, чтобы textarea начиналась с новой строки */
+    color: #eee;
+    margin-left: 10px;
+    margin-bottom:5px;
+}
+
+
+/* Стили для textarea (поле ввода комментария) */
+#form textarea#comment-entry {
+    width: 80%;
+    max-width: 660px;
+    padding: 10px;
+    padding-top: 4px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #333;
+    color: #eee;
+    flex-grow: 1; /* Позволяем полю ввода растягиваться */
+    resize: none; /* Запрещаем пользователю изменять размер поля ввода */
+    min-height: 90px; /* Минимальная высота для textarea */
+    max-height: 140px; /* Максимальная высота */
+    line-height: 1.4;
+    font-size: large;
+}
+
+
+/* Стилизация скроллбара для textarea */
+#form textarea#comment-entry::-webkit-scrollbar {
+    width: 8px; /* Ширина скроллбара */
+}
+
+#form textarea#comment-entry::-webkit-scrollbar-track {
+    background-color: #212121; /* Цвет фона трека */
+    border-radius: 4px;
+}
+
+#form textarea#comment-entry::-webkit-scrollbar-thumb {
+    background-color: #f44336; /* Цвет ползунка */
+    border-radius: 4px;
+}
+
+#form textarea#comment-entry::-webkit-scrollbar-thumb:hover {
+    background-color: #d32f2f; /* Цвет ползунка при наведении */
+}
+
+
+/* Кнопка "Отправить!" */
+#form #send-btn {
+    background-color: #f44336;
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 1.0em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    min-width: 120px;
+    flex-shrink: 0;
+    height: 40px;
+}
+
+#form #send-btn:hover {
+    background-color: #d32f2f;
+}
+
+
+/* Ссылка "Выйти из системы!" (h2, в правом верхнем углу) */
+body > a[href="/logout"] h1 {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    margin: 0;
+    color: #9c27b0;
+    transition: color 0.3s ease;
+    font-size: 1.6em;
+    white-space: nowrap;
+}
+
+body > a[href="/logout"] h1:hover {
+    color: #ba68c8;
+}
+
+
+/* Ссылка "Вернуться к остальным темам!" (h3, в левом верхнем углу) */
+body > a[href="/main"] h3 {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    margin: 0;
+    color: #9c27b0;
+    transition: color 0.3s ease;
+    font-size: 1.25em;
+    white-space: nowrap;
+}
+
+body > a[href="/main"] h3:hover {
+    color: #ba68c8;
+}
+
+
+/* Стили для флеш-сообщений */
+.flash {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: center;
+    width: 250px;
+}
+
+.flash.success {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+.flash.error {
+    background-color: #f44336;
+    color: #fff;
+}

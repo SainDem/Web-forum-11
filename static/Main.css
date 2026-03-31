@@ -1,0 +1,180 @@
+/* Общие стили */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Очень темно-серый фон */
+    color: #eee; /* Светло-серый текст */
+}
+
+a {
+    color: #f44336; /* Красный цвет */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d32f2f; /* Более темный красный при наведении */
+}
+
+
+/* Стили для контейнера форума */
+#forum {
+    max-width: 800px; /* Ограничение ширины */
+    margin: 20px auto; /* Центрирование */
+    background-color: #333; /* Темно-серый фон */
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Тень */
+    height: 510px; /* Увеличенная высота */
+}
+
+
+/* Заголовок */
+#title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#title h1 {
+    color: #f44336;
+}
+
+
+/* Список тем */
+#comments {
+    margin-bottom: 20px;
+    height: 410px;
+    overflow-y: auto; /* Добавляем вертикальный скроллбар */
+}
+
+
+/* Стилизация скроллбара */
+#comments::-webkit-scrollbar {
+    width: 8px;
+}
+
+#comments::-webkit-scrollbar-track {
+    background-color: #212121; /* Цвет фона трека */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb {
+    background-color: #f44336; /* Цвет ползунка */
+    border-radius: 4px;
+}
+
+#comments::-webkit-scrollbar-thumb:hover {
+    background-color: #d32f2f; /* Цвет ползунка при наведении */
+}
+
+.comment {
+    padding: 12px;
+    border-bottom: 1px solid #555; /* Разделитель между темами */
+}
+
+.comment:last-child {
+    border-bottom: none; /* Убираем разделитель у последнего комментария */
+}
+
+.comment a.username {
+    color: #eee; /* Светло-серый текст для имени пользователя */
+    display: block; /* Занимает всю ширину контейнера */
+    padding: 8px 12px;
+    background-color: #424242; /* Темно-серый фон для имени пользователя */
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    height: fit-content;
+}
+
+.comment a.username:hover {
+    background-color: #616161; /* Более светлый темно-серый при наведении */
+    color: #f44336; /* Красный цвет при наведении */
+}
+
+
+/* Форма создания темы */
+#form {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #424242;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Тень */
+    text-align: center; /* Центрируем содержимое формы */
+    height: 85px;
+}
+
+#user-entry a {
+    color: #eee;
+    margin-right: 10px;
+}
+
+#form input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #333;
+    color: #eee;
+}
+
+#form .myButton {
+    background-color: #f44336;
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.9em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    min-width: 120px;
+}
+
+#form .myButton:hover {
+    background-color: #d32f2f;
+}
+
+
+/* Ссылка "Выйти из системы" */
+a h2 {
+    position: absolute; /* Абсолютное позиционирование */
+    top: 20px; /* Отступ от верха */
+    right: 20px; /* Отступ от правого края */
+    margin: 0; /* Убираем стандартные отступы */
+    color: #9c27b0; /* Фиолетовый цвет */
+    transition: color 0.3s ease;
+}
+
+a h2:hover {
+    color: #ba68c8; /* Более светлый фиолетовый при наведении */
+}
+
+#form {
+    margin-top: 0px;
+}
+
+
+/* Flash-сообщения */
+.flash {
+    position: absolute; /* Абсолютное позиционирование */
+    top: 20px; /* Отступ от верха */
+    left: 20px; /* Отступ от правого края */
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: center;
+    width: 250px;
+}
+
+.flash.success {
+    background-color: #4caf50; /* Зеленый для успеха */
+    color: #fff;
+}
+
+.flash.error {
+    background-color: #f44336; /* Красный для ошибки */
+    color: #fff;
+}

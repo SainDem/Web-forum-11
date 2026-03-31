@@ -1,0 +1,14 @@
+<div id="forum">
+        <div id="title">
+            <h1>Темы для разговора</h1>
+        </div>
+
+        <div id="comments">
+            {% for topic in topics | reverse %}
+                <div class="comment">
+                    <a class="username" href="/forum/{{ topic.theme | urlencode | replace('/', '%2F') }}/{{ topic.id }}">{{ topic.theme }}</a>
+                </div>
+            {% endfor %}
+        </div>
+
+</div>

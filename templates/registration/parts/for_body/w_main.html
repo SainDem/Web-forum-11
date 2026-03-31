@@ -1,0 +1,15 @@
+{% extends 'registration/welcome.html' %}
+
+{% block content %}
+
+    {% for cat, msg in get_flashed_messages(True) %}
+        <div class="flash {{ cat }}">{{ msg }}</div>
+    {% endfor %}
+
+    <div class="welcome-message">
+        <h1>Добро пожаловать на лучший форум!</h1>
+        <p>Здесь вы можете создавать интересные темы, общаться с единомышленниками, делиться своим опытом и узнавать много нового.</p>
+        <p>Присоединяйтесь к нашему сообществу и станьте частью увлекательных дискуссий!</p>
+    </div>
+
+{% endblock %}

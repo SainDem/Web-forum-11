@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../static/Main.css">
+    <meta charset="UTF-8">
+    <title>PyChan</title>
+</head>
+<body>
+    {% for cat, msg in get_flashed_messages(True) %}
+        <div class="flash {{ cat }}">{{ msg }}</div>
+    {% endfor %}
+
+    {% include './main/parts/for_body/forum_themes.html' %}
+    {% include './main/parts/for_body/themes_form.html' %}
+    <a href="/logout"><h2>Выйти из системы!</h2></a>
+</body>
+</html>

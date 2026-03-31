@@ -1,0 +1,25 @@
+{% extends 'registration/welcome.html' %}
+
+{% block content %}
+
+    {% for cat, msg in get_flashed_messages(True) %}
+        <div class="flash {{ cat }}">{{ msg }}</div>
+    {% endfor %}
+
+
+    <form method="post" id="admission-form" action="/login">
+        <h1>Вход</h1>
+
+        <label for="ad-login-entry">Имя пользователя:</label>
+        <input id="ad-login-entry" name="username" type="text" pattern="^[А-Яа-яЁё\s]+${3, 20}">
+
+        <label for="ad-password-entry">Пароль:</label>
+        <input id="ad-password-entry" name="password" pattern="[a-zA-z0-9]{5,}" type="text">
+
+        <div class="button-wrapper">
+            <button id="enter" type="submit">Войти</button>
+        </div>
+
+    </form>
+
+{% endblock content %}
